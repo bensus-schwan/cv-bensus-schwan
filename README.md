@@ -1,2 +1,2 @@
 # cv-bensus-schwan
-Mi curriculum a abril 2026
+Mi curriculum a diciembre de 2026
